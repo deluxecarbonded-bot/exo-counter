@@ -1,0 +1,6 @@
+component StatPill(label, value) {
+  div.pill {
+    span.pill-label "{label}"
+    span.pill-value "{value}"
+  }
+}

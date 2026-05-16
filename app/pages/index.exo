@@ -1,0 +1,16 @@
+@page "/" layout="main" title="Counter" {
+  section.hero {
+    h1 "Counter"
+    p.lead "Click the button. Watch the number go up. That's the whole app."
+  }
+
+  section.counter {
+    div.value "{count}"
+    div.row {
+      button.btn "Reset"  on click -> reset()
+      button.btn.primary "+1" on click -> bump()  effect="ripple"
+      button.btn "+10" on click -> bumpBy(10)
+    }
+    p.status "{status}"
+  }
+}

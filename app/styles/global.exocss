@@ -1,0 +1,17 @@
+* { box-sizing: border-box }
+html, body { background: #08080c  color: #f5f5fa  margin: 0  font-family: Inter,sans-serif }
+
+.app { min-height: 100vh  display: flex  flex-direction: column }
+.center { flex: 1  display: flex  flex-direction: column  align-items: center  justify-content: center  padding: 32 }
+
+.hero h1 { font-size: 48  margin: 0 }
+.hero p.lead { color: #aaa  margin-top: 8 }
+
+.counter { margin-top: 48  text-align: center }
+.value { font-size: 120  font-weight: 800  color: #7c5cff  line-height: 1 }
+.row { margin-top: 24  display: flex  gap: 12  justify-content: center }
+.btn { padding: 10 20  border-radius: 999px  border: 1px solid #333  background: #1a1a22  color: #f5f5fa  cursor: pointer  font-size: 16 }
+.btn.primary { background: #7c5cff  border-color: #7c5cff }
+.btn:hover { transform: translateY(-2px) }
+.status { margin-top: 24  color: #888  font-size: 14 }
+.fine { text-align: center  padding: 16  color: #555  font-size: 12 }

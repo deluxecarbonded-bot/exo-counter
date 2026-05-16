@@ -1,0 +1,10 @@
+state count = 0
+computed status = count == 0 ? "ready" : count >= 100 ? "you really like clicking" : count >= 10 ? "warming up" : "keep going"
+
+action bump        { count = count + 1 }
+action bumpBy(by)  { count = count + by }
+action reset       { count = 0 }
+
+on count.change {
+  if count == 100 { confetti() }
+}
